@@ -14,6 +14,7 @@ import WhyChooseUs from '@/components/WhyChooseUs';
 import InstagramGallery from '@/components/InstagramGallery';
 import Newsletter from '@/components/Newsletter';
 import Footer from '@/components/Footer';
+import ScrollVideoSection from '@/components/ScrollVideoSection';
 import SearchModal from '@/components/SearchModal';
 import CartDrawer from '@/components/CartDrawer';
 import MobileNav from '@/components/MobileNav';
@@ -35,6 +36,7 @@ export default function Home() {
       />
 
       <main>
+        <ScrollVideoSection />
         <Hero />
         <Heritage />
         <FeaturedCollections />
