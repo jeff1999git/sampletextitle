@@ -91,7 +91,7 @@ function getY(s: Scene, p: number): number {
 }
 
 function frameSrc(i: number) {
-  return `/scroll_images/ezgif-frame-${String(i + 1).padStart(3, '0')}.png`;
+  return `/scroll_images/ezgif-frame-${String(i + 1).padStart(3, '0')}.webp`;
 }
 
 // ─── Component ───────────────────────────────────────────────────────────────
